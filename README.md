@@ -1,12 +1,8 @@
 
 #
 
->
+【入口】:https://xn--mes358aby2apfg.com/register?code=MsfQFllg&cover=sfw
 
-## 快速选择
-
-| 定位 | 注册入口 | 【https://xn--mes358aby2apfg.com/register?code=MsfQFllg&cover=sfw】
-| --- | --- | --- | --- | --- | --- |
 
 ## 套餐亮点
 
